@@ -1,0 +1,130 @@
+.leadership-page {
+  --navy: #0A2540;
+  --navy-soft: #13355A;
+  --gold: #E85D04;
+  --bone: #FFFFFF;
+  --steel: #8A93A3;
+  --line: rgba(255, 255, 255, 0.12);
+  --line-strong: rgba(255, 255, 255, 0.24);
+  --serif: "Fraunces", "Times New Roman", serif;
+  --sans: "Archivo", -apple-system, sans-serif;
+  --mono: "JetBrains Mono", monospace;
+  font-family: var(--sans);
+  background: var(--navy);
+  color: var(--bone);
+}
+
+.leadership-page * { box-sizing: border-box; }
+.leadership-page .container { max-width: 1320px; margin: 0 auto; padding: 0 32px; }
+.leadership-page section { padding: 110px 0; position: relative; }
+
+.leadership-page .founders,
+.leadership-page .org,
+.leadership-page .governance {
+  padding: 55px 0;
+}
+
+.leadership-page h1,
+.leadership-page h2,
+.leadership-page h3,
+.leadership-page h4 { font-family: var(--serif); font-weight: 400; letter-spacing: -0.02em; line-height: 1.08; }
+
+.leadership-page .eyebrow {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.leadership-page .eyebrow::before { content: ""; width: 24px; height: 1px; background: var(--gold); }
+
+.leadership-page .subhero {
+  padding: 60px 0 80px;
+  background: radial-gradient(ellipse 50% 60% at 90% 50%, rgba(232, 93, 4, 0.12) 0%, transparent 60%), var(--navy);
+}
+.leadership-page .breadcrumb { font-family: var(--mono); font-size: 11px; letter-spacing: 0.16em; color: var(--steel); text-transform: uppercase; margin-bottom: 28px; display: flex; gap: 8px 12px; flex-wrap: wrap; }
+.leadership-page .breadcrumb a { color: var(--steel); text-decoration: none; }
+.leadership-page .breadcrumb .sep { color: var(--gold); opacity: 0.7; }
+.leadership-page .breadcrumb .current { color: var(--bone); }
+.leadership-page .subhero-inner { display: grid; grid-template-columns: 1.5fr 1fr; gap: 64px; align-items: end; }
+.leadership-page .subhero h1 { font-size: clamp(38px, 5vw, 72px); margin: 18px 0 24px; }
+.leadership-page .subhero h1 em { color: var(--gold); font-style: italic; }
+.leadership-page .subhero p.lede { font-size: 17px; line-height: 1.65; color: rgba(255, 255, 255, 0.78); }
+.leadership-page .subhero-meta { border-left: 2px solid var(--gold); padding-left: 24px; }
+.leadership-page .subhero-meta-item { padding: 14px 0; border-bottom: 1px dashed var(--line); display: flex; justify-content: space-between; font-family: var(--mono); font-size: 12px; }
+.leadership-page .subhero-meta-item .k { color: var(--steel); text-transform: uppercase; letter-spacing: 0.1em; font-size: 10.5px; }
+
+.leadership-page .founders {
+  background: var(--paper);
+  color: var(--navy);
+}
+.leadership-page .section-head { display: grid; grid-template-columns: 1fr 1.2fr; gap: 56px; align-items: end; margin-bottom: 56px; }
+.leadership-page .section-head h2 { font-size: clamp(30px, 4vw, 52px); margin-top: 14px; }
+.leadership-page .section-head h2 em { color: var(--gold); font-style: italic; }
+.leadership-page .section-head p { color: rgba(255, 255, 255, 0.72); line-height: 1.65; }
+.leadership-page .founders .section-head p,
+.leadership-page .org .section-head p { color: #3A4253; }
+
+.leadership-page .founder-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 6px; background: var(--paper); }
+.leadership-page .founder-card { background: var(--paper); padding: 44px 40px; border: 1px solid rgba(10, 37, 64, 0.1); }
+.leadership-page .founder-card.primary { border-top: 2px solid var(--gold); }
+.leadership-page .founder-tag { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.18em; color: var(--gold); text-transform: uppercase; margin-bottom: 20px; }
+.leadership-page .founder-monogram-row { display: flex; gap: 20px; align-items: center; }
+.leadership-page .founder-monogram { width: 86px; height: 86px; border: 2px solid var(--gold); display: flex; align-items: center; justify-content: center; font-family: var(--serif); font-style: italic; font-size: 36px; color: var(--gold); }
+.leadership-page .founder-name h3 { font-size: 30px; color: var(--navy); }
+.leadership-page .founder-name h3 em { color: var(--gold); font-style: italic; }
+.leadership-page .founder-roles { font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; color: var(--gold); text-transform: uppercase; }
+
+.leadership-page .org {
+  background: var(--paper);
+  color: var(--navy);
+}
+.leadership-page .org-tabs { display: flex; border-bottom: 1px solid rgba(10, 37, 64, 0.12); flex-wrap: wrap; }
+.leadership-page .org-tab { padding: 16px 24px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em; color: var(--steel); text-transform: uppercase; background: transparent; border: none; border-bottom: 2px solid transparent; margin-bottom: -1px; cursor: pointer; }
+.leadership-page .org-tab.active { color: var(--gold); border-bottom-color: var(--gold); }
+.leadership-page .org-panel { display: none; padding-top: 40px; }
+.leadership-page .org-panel.active { display: block; }
+.leadership-page .org-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; padding: 6px; background: var(--paper); }
+.leadership-page .role-card { background: var(--paper); padding: 28px 24px; min-height: 190px; border: 1px solid rgba(10, 37, 64, 0.1); }
+.leadership-page .role-card.named { border-top: 2px solid var(--gold); }
+.leadership-page .role-card h4 { color: var(--navy); }
+.leadership-page .role-tag { font-family: var(--mono); font-size: 10px; letter-spacing: 0.16em; color: var(--steel); text-transform: uppercase; margin-bottom: 8px; }
+.leadership-page .role-named { font-family: var(--mono); font-size: 11px; color: var(--gold); margin-bottom: 10px; }
+.leadership-page .role-card p { font-size: 13px; line-height: 1.6; color: #3A4253; }
+
+.leadership-page .governance { background: var(--bone); color: var(--navy); }
+.leadership-page .governance .eyebrow { color: #1B4D8F; }
+.leadership-page .governance .eyebrow::before { background: #1B4D8F; }
+.leadership-page .governance .section-head h2,
+.leadership-page .governance .section-head h2 em { color: var(--navy); }
+.leadership-page .governance .section-head p { color: #3A4253; }
+
+.leadership-page .lead-cta {
+  background: radial-gradient(ellipse 80% 60% at 50% 30%, rgba(232, 93, 4, 0.10) 0%, transparent 70%), var(--navy);
+  text-align: center;
+  padding: 100px 0;
+}
+.leadership-page .lead-cta .eyebrow { justify-content: center; display: inline-flex; }
+.leadership-page .lead-cta h2 { font-size: clamp(32px, 4.2vw, 56px); margin-top: 18px; }
+.leadership-page .lead-cta h2 em { color: var(--gold); font-style: italic; }
+
+.leadership-page .reveal { opacity: 0; transform: translateY(30px); transition: opacity .8s ease, transform .8s ease; }
+.leadership-page .reveal.in { opacity: 1; transform: translateY(0); }
+
+@media (max-width: 980px) {
+  .leadership-page .subhero-inner,
+  .leadership-page .section-head,
+  .leadership-page .founder-grid,
+  .leadership-page .org-grid { grid-template-columns: 1fr; }
+  .leadership-page section { padding: 80px 0; }
+
+  .leadership-page .founders,
+  .leadership-page .org,
+  .leadership-page .governance {
+    padding: 40px 0;
+  }
+}
